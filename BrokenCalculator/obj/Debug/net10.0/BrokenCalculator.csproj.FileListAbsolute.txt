@@ -1,0 +1,15 @@
+C:\Users\david\RiderProjects\BrokenCalculator\bin\Debug\net10.0\BrokenCalculator.exe
+C:\Users\david\RiderProjects\BrokenCalculator\bin\Debug\net10.0\BrokenCalculator.deps.json
+C:\Users\david\RiderProjects\BrokenCalculator\bin\Debug\net10.0\BrokenCalculator.runtimeconfig.json
+C:\Users\david\RiderProjects\BrokenCalculator\bin\Debug\net10.0\BrokenCalculator.dll
+C:\Users\david\RiderProjects\BrokenCalculator\bin\Debug\net10.0\BrokenCalculator.pdb
+C:\Users\david\RiderProjects\BrokenCalculator\obj\Debug\net10.0\BrokenCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\RiderProjects\BrokenCalculator\obj\Debug\net10.0\BrokenCalculator.AssemblyInfoInputs.cache
+C:\Users\david\RiderProjects\BrokenCalculator\obj\Debug\net10.0\BrokenCalculator.AssemblyInfo.cs
+C:\Users\david\RiderProjects\BrokenCalculator\obj\Debug\net10.0\BrokenCalculator.csproj.CoreCompileInputs.cache
+C:\Users\david\RiderProjects\BrokenCalculator\obj\Debug\net10.0\BrokenCalculator.sourcelink.json
+C:\Users\david\RiderProjects\BrokenCalculator\obj\Debug\net10.0\BrokenCalculator.dll
+C:\Users\david\RiderProjects\BrokenCalculator\obj\Debug\net10.0\refint\BrokenCalculator.dll
+C:\Users\david\RiderProjects\BrokenCalculator\obj\Debug\net10.0\BrokenCalculator.pdb
+C:\Users\david\RiderProjects\BrokenCalculator\obj\Debug\net10.0\BrokenCalculator.genruntimeconfig.cache
+C:\Users\david\RiderProjects\BrokenCalculator\obj\Debug\net10.0\ref\BrokenCalculator.dll
